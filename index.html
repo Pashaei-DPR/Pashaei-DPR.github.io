@@ -1,224 +1,38 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mohammad Pashaei</title>
-
-  <!-- Google Font matching your sketch handwriting style -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mohammad Pashaei’s research in multi-agent reinforcement learning, complex systems, and intelligent decision-making.">
+  <title>Mohammad Pashaei | Research</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      background-color: #ffffff;
-      color: #000000;
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-    }
-
-    /* Centered Header Section */
-    .header {
-      max-width: 900px;
-      margin: 30px auto 25px auto;
-      padding: 0 20px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;    /* Centers photo and name horizontally */
-      justify-content: center;
-      gap: 15px;
-    }
-
-    /* Circle profile photo - centered, no border */
-    .profile-photo {
-      width: 130px;
-      height: 130px;
-      border-radius: 50%;
-      border: none;
-      object-fit: cover;
-      display: block;
-    }
-
-    /* Brand row: Logo to the left of the Name, centered */
-    .brand {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-    }
-
-    /* Logo size */
-    .logo-img {
-      width: 48px;
-      height: 48px;
-      object-fit: contain;
-    }
-
-    .name-title {
-      font-size: 32px;
-      font-family: Georgia, serif;
-      font-style: italic;
-      font-weight: 700;
-      color: #276d65;
-    }
-
-    /* Teal Navigation Bar */
-    .nav-bar {
-      background-color: #236e69;
-      padding: 12px 20px;
-      width: 100%;
-    }
-
-    .nav-container {
-      max-width: 900px;
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 15px;
-    }
-
-    .nav-container a {
-      color: #ffffff;
-      text-decoration: none;
-      font-family: 'Caveat', cursive;
-      font-size: 26px;
-      letter-spacing: 0.5px;
-    }
-
-    .nav-container a:hover {
-      text-decoration: underline;
-    }
-
-    /* Content Area */
-    .content {
-      max-width: 900px;
-      margin: 40px auto;
-      padding: 0 20px;
-    }
-
-    /* Section Titles in Handwriting Font */
-    h2 {
-      font-family: 'Caveat', cursive;
-      font-size: 34px;
-      font-weight: 700;
-      color: #000000;
-      margin-bottom: 8px;
-    }
-
-    /* Simple Dashed Separator */
-    .separator {
-      border: none;
-      border-top: 1.5px dashed #333333;
-      margin: 35px 0;
-    }
-
-    p {
-      font-size: 16px;
-      color: #222222;
-      margin-bottom: 12px;
-    }
-
-    ul {
-      margin-left: 20px;
-      margin-bottom: 12px;
-    }
-
-    li {
-      margin-bottom: 8px;
-      font-size: 16px;
-    }
+    :root{--ink:#172a2a;--muted:#526563;--teal:#236e69;--pale:#eaf3f1;--line:#c8d8d5}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:#fff;font-family:'DM Sans',Arial,sans-serif;font-size:16px;line-height:1.75}a{color:var(--teal);text-underline-offset:4px}a:hover{color:#133f3d}a:focus-visible{outline:3px solid #e19c4e;outline-offset:4px}.wrap{width:min(100% - 40px,980px);margin:auto}.masthead{text-align:center;padding:58px 0 42px}.monogram{display:grid;place-items:center;width:76px;height:76px;margin:0 auto 15px;border:1px solid #aac9c4;border-radius:50%;font:italic 700 29px Georgia,serif;color:var(--teal);background:var(--pale)}h1{font:italic 700 clamp(2.2rem,5vw,3.3rem)/1.1 Georgia,serif;letter-spacing:-.04em;color:var(--teal);margin:0}.subtitle{margin:12px 0 0;color:var(--muted)}nav{background:var(--teal)}.nav-inner{display:flex;justify-content:center;align-items:center;gap:12px 28px;flex-wrap:wrap;padding:12px 0}nav a{font:600 1.45rem/1.2 Caveat,cursive;color:#fff;text-decoration:none}nav a:hover{color:#fff;text-decoration:underline}main{padding:42px 0 70px}.intro{max-width:780px}.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-weight:700;font-size:.75rem;color:var(--teal);margin:0 0 10px}.lead{font:400 clamp(1.45rem,3vw,2rem)/1.4 Georgia,serif;letter-spacing:-.02em;margin:0 0 20px}.intro p:not(.eyebrow):not(.lead){color:var(--muted);max-width:740px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.tag{background:var(--pale);color:#205d58;padding:5px 12px;border-radius:30px;font-size:.85rem;font-weight:600}.section{border-top:1px dashed #9cb7b3;margin-top:45px;padding-top:33px;scroll-margin-top:20px}h2{font:700 2.3rem/1.1 Caveat,cursive;margin:0 0 18px;color:#183d39}h3{font-size:1.05rem;line-height:1.4;margin:0 0 5px}p{margin:0 0 12px}.muted{color:var(--muted)}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.project{padding:22px;border:1px solid var(--line);border-radius:8px;background:#fcfefd}.project p{color:var(--muted);margin:0}.items{list-style:none;padding:0;margin:0}.items li{padding:18px 0;border-bottom:1px solid #e4edeb}.items li:first-child{padding-top:0}.items li:last-child{border:0}.items p{margin:5px 0 0}.meta{font-size:.9rem;color:var(--muted)}.label{display:inline-block;font-size:.75rem;font-weight:700;color:#205d58;background:var(--pale);padding:2px 8px;border-radius:3px;margin:0 0 6px}.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 30px}.skills p{margin:0}.contact{background:var(--pale);padding:28px;border-radius:8px}.contact h2{margin-bottom:8px}.links{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:18px;font-weight:600}footer{border-top:1px solid #e2ecea;padding:25px 0;color:var(--muted);font-size:.88rem}@media(max-width:620px){.masthead{padding:42px 0 32px}.nav-inner{gap:10px 21px}.project-grid,.skills{grid-template-columns:1fr}main{padding-top:32px}.section{margin-top:35px}.wrap{width:min(100% - 32px,980px)}}
   </style>
 </head>
 <body>
-
-  <!-- 1. Centered Header: Photo above, Logo to the left of the Name -->
-  <div class="header">
-    <img src="admin.jpg" alt="Mohammad Pashaei" class="profile-photo">
-
-    <div class="brand">
-      <img src="white_logo.jpg" alt="Logo" class="logo-img">
-      <h1 class="name-title">Mohammad Pashaei</h1>
-    </div>
-  </div>
-
-  <!-- 2. Navigation Bar -->
-  <nav class="nav-bar">
-    <div class="nav-container">
-      <a href="#">Loud Thinking</a>
-      <a href="CV_Mohammad_Pashaei.pdf" target="_blank">My CV</a>
-      <a href="https://www.linkedin.com/in/mohammad-pashaei-xii/" target="_blank">LinkedIn</a>
-      <a href="https://github.com/Pashaei-DPR" target="_blank">GitHub</a>
-      <a href="https://scholar.google.com/citations?user=jHeEncoAAAAJ&hl=en" target="_blank">Google Scholar</a>
-      <a href="mailto:Mo.pashaei.xii@gmail.com">Mo.pashaei.xii@gmail.com</a>
-    </div>
-  </nav>
-
-  <!-- 3. Main Text Content with Simple Dashed Separators -->
-  <main class="content">
-
-    <!-- About me -->
-    <section>
-      <h2>About me</h2>
-      <p>Write your introduction text here.</p>
-    </section>
-
-    <hr class="separator">
-
-    <!-- Projects -->
-    <section>
-      <h2>Projects</h2>
-      <p>Write your project details here as plain text, or add list items:</p>
-      <ul>
-        <li><strong>Project One:</strong> Brief description of the project.</li>
-        <li><strong>Project Two:</strong> Brief description of the project.</li>
-      </ul>
-    </section>
-
-    <hr class="separator">
-
-    <!-- Ongoing Projects -->
-    <section>
-      <h2>Ongoing Projects</h2>
-      <p>Write your ongoing project text directly here:</p>
-      <ul>
-        <li><strong>Current Research:</strong> Brief description of ongoing work.</li>
-      </ul>
-    </section>
-
-    <hr class="separator">
-
-    <!-- Publications -->
-    <section>
-      <h2>Publications</h2>
-     
-      <ul>
-      
-        <li> Forootan, E., Mahmoudi, S., Pashaei, M., Khodadadi Aski, F., Bahrami, F., & Masoudi-Nejad, A. (2026).
-        RSP-ADMM-PID: Robust Safety-Projected Adaptive Glucose Control Across Heterogeneous Virtual Cohorts.
-        Proceedings of the 33rd National and 11th International Iranian Conference on Biomedical Engineering (ICBME).
-        (Accepted)</li>
-         <li> Pashaei, M., Tayebi, A., Amiri, H., & Fahim, A. (2025). Short-term gains vs. long-term success: Reward strategy design for reinforcement learning in football. Proceedings of the 32nd National and 10th International Iranian Conference on Biomedical Engineering (ICBME), 1327–1331, IEEE. DOI: 10.1109/ICBME68496.2025.11392257.</li>
-         <li> Pashaei, M., Forootan, E., Mahmoudi, S., Mazaheri, R., & Masoudi-Nejad, A. (2025). AXAN-Net: An
-        adaptive exponential approximator neural network for latent feature composition with application in audiobased fan fault detection. Proceedings of the 11th International Conference on Signal Processing and Intelligent</li>
-        Systems (ICSPIS), 474–479, IEEE. DOI: 10.1109/ICSPIS68676.2025.11551758.
-        <li>  Pashaei, M., Aghdaei, A., & Khorramabadi Arani, M. (2024). Audio-based fault diagnosis of ventilation fans
-        using machine learning algorithms. Proceedings of the 14th International Conference on Acoustics and Vibration
-        (ISAV).</li>
-
-        
-      </ul>
-    </section>
-
-  </main>
-
-</body>
-</html>
+  <header class="masthead wrap"><div class="monogram" aria-hidden="true">MP</div><h1>Mohammad Pashaei</h1><p class="subtitle">Multi-agent learning · Complex systems · Intelligent decision-making</p></header>
+  <nav aria-label="Main navigation"><div class="nav-inner wrap"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#contact">Contact</a><a href="CV_Pashaei.pdf">My CV</a></div></nav>
+  <main class="wrap">
+    <section id="about" class="intro"><p class="eyebrow">Hello, I’m Mohammad</p><p class="lead">I study how intelligent agents learn, coordinate, and adapt in complex environments.</p><p>My research focuses on multi-agent reinforcement learning and complex systems, with an emphasis on football simulation, strategic behavior, and the emergence of coordination. My background spans sports engineering, mechanical engineering, and applied machine learning.</p><div class="tags"><span class="tag">Multi-agent RL</span><span class="tag">Complex systems</span><span class="tag">Game theory</span><span class="tag">Network science</span><span class="tag">Emergent behavior</span></div></section>
+    <section id="research" class="section"><h2>Research &amp; projects</h2><div class="project-grid">
+      <article class="project"><h3>Opponent tactical awareness in football</h3><p>Master’s thesis research using multi-agent reinforcement learning to investigate opponent tactics, decentralized coordination, and emergent behavior in football simulation.</p></article>
+      <article class="project"><h3>Global-context critic</h3><p>Research on asymmetric actor-critic methods for multi-agent football simulation, including how global environmental signals can lead to overfitting.</p></article>
+      <article class="project"><h3>Strategic alignment &amp; reward optimization</h3><p>Studying how cooperative behavior and effective rules can emerge from environmental structure in multi-agent systems.</p></article>
+      <article class="project"><h3>Acoustic fault diagnosis</h3><p>Machine-learning methods for diagnosing ventilation fan faults using acoustic and vibration data, including spectral and cepstral features.</p></article>
+    </div></section>
+    <section id="publications" class="section"><h2>Publications</h2><ul class="items">
+      <li><span class="label">Journal · Accepted manuscript</span><h3>Global-Context Critic: Asymmetric Actor-Critic for Multi-Agent Football Simulation</h3><p class="meta">Pashaei, M., Bohloul, A., &amp; Fahim, A. · Journal of Algorithms and Computation · 2026</p></li>
+      <li><span class="label">Journal · Full article in press</span><h3>Unsupervised Plank Posture Assessment Using Fuzzy C-Means Clustering and Multi-Objective Threshold Optimization</h3><p class="meta">Pashaei, M., Mortezania, F., &amp; Amiri, H. · Journal of Research in Health · Abstract published</p></li>
+      <li><span class="label">Conference · Accepted and presented</span><h3>RSP-ADMM-PID: Robust Safety-Projected Adaptive Glucose Control Across Heterogeneous Virtual Cohorts</h3><p class="meta">Forootan, E., Mahmoudi, S., Pashaei, M., et al. · ICBME · 2026</p></li>
+      <li><span class="label">Conference · 2025</span><h3>AXAN-Net: An Adaptive Exponential Approximator Neural Network for Latent Feature Composition with Application in Audio-Based Fan Fault Detection</h3><p class="meta">Pashaei, M., Forootan, E., Mahmoudi, S., Mazaheri, R., &amp; Masoudi-Nejad, A. · ICSPIS · IEEE</p><p><a href="https://doi.org/10.1109/ICSPIS68676.2025.11551758">View publication</a></p></li>
+      <li><span class="label">Conference · 2025</span><h3>Short-Term Gains vs. Long-Term Success: Reward Strategy Design for Reinforcement Learning in Football</h3><p class="meta">Pashaei, M., Tayebi, A., Amiri, H., &amp; Fahim, A. · ICBME · IEEE</p><p><a href="https://doi.org/10.1109/ICBME68496.2025.11392257">View publication</a></p></li>
+      <li><span class="label">Conference · 2024</span><h3>Audio-Based Fault Diagnosis of Ventilation Fans Using Machine Learning Algorithms</h3><p class="meta">Pashaei, M., Aghdaei, A., &amp; Khorramabadi Arani, M. · ISAV</p></li>
+    </ul></section>
+    <section id="education" class="section"><h2>Education</h2><ul class="items"><li><h3>M.Sc. in Sports Engineering</h3><p class="meta">University of Tehran · 2024–2026</p><p>Applied multi-agent reinforcement learning and complex systems. GPA: 19.30/20; top 3 student in cohort. Supervisors: Dr. Ali Fahim and Dr. Akbar Bohloul.</p></li><li><h3>B.Sc. in Mechanical Engineering (Mechatronics)</h3><p class="meta">Isfahan University of Technology · 2018–2023</p><p>Thesis: Audio-Based Fault Diagnosis of Ventilation Fans Using Machine Learning Algorithms.</p></li></ul></section>
+    <section class="section"><h2>Tools &amp; experience</h2><div class="skills"><p><strong>Learning &amp; optimization</strong><br><span class="muted">PyTorch, PyTorch Geometric, JAX, Stable Baselines3, Gymnasium, PettingZoo, scikit-learn</span></p><p><strong>Programming &amp; data</strong><br><span class="muted">Python, C++, MATLAB, NumPy, Pandas, NetworkX, SciPy</span></p><p><strong>Teaching</strong><br><span class="muted">Teaching assistant in Digital Image Processing and Linear Algebra at the University of Tehran.</span></p><p><strong>Applied engineering</strong><br><span class="muted">Experience in reliability planning, machine-learning engineering, and industrial automation.</span></p></div></section>
+    <section id="contact" class="section"><div class="contact"><h2>Get in touch</h2><p>Interested in research, collaboration, or a conversation? I’d be glad to connect.</p><a href="mailto:Mo.pashaei.xii@gmail.com">Mo.pashaei.xii@gmail.com</a><div class="links"><a href="https://www.linkedin.com/in/mohammad-pashaei-xii/">LinkedIn</a><a href="https://github.com/Pashaei-DPR">GitHub</a><a href="https://scholar.google.com/citations?user=jHeEncoAAAAJ&amp;hl=en">Google Scholar</a><a href="CV_Pashaei.pdf">Download CV</a></div></div></section>
+  </main><footer><div class="wrap">Mohammad Pashaei · Research &amp; projects</div></footer>
+</body></html>
