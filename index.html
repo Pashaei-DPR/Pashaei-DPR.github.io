@@ -1,39 +1,243 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mohammad Pashaei’s research in multi-agent reinforcement learning, complex systems, and intelligent decision-making.">
-  <title>Mohammad Pashaei | Research</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohammad Pashaei</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+
   <style>
-    :root{--ink:#172a2a;--muted:#526563;--teal:#236e69;--pale:#eaf3f1;--line:#c8d8d5}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:#fff;font-family:'DM Sans',Arial,sans-serif;font-size:16px;line-height:1.75}a{color:var(--teal);text-underline-offset:4px}a:hover{color:#133f3d}a:focus-visible{outline:3px solid #e19c4e;outline-offset:4px}.wrap{width:min(100% - 40px,980px);margin:auto}.masthead{text-align:center;padding:58px 0 42px}.monogram{display:grid;place-items:center;width:76px;height:76px;margin:0 auto 15px;border:1px solid #aac9c4;border-radius:50%;font:italic 700 29px Georgia,serif;color:var(--teal);background:var(--pale)}.profile-photo{width:130px;height:130px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 15px}.brand{display:flex;align-items:center;justify-content:center;gap:12px}.logo-img{width:48px;height:48px;object-fit:contain}h1{font:italic 700 clamp(2.2rem,5vw,3.3rem)/1.1 Georgia,serif;letter-spacing:-.04em;color:var(--teal);margin:0}.subtitle{margin:12px 0 0;color:var(--muted)}nav{background:var(--teal)}.nav-inner{display:flex;justify-content:center;align-items:center;gap:12px 28px;flex-wrap:wrap;padding:12px 0}nav a{font:600 1.45rem/1.2 Caveat,cursive;color:#fff;text-decoration:none}nav a:hover{color:#fff;text-decoration:underline}main{padding:42px 0 70px}.intro{max-width:780px}.eyebrow{text-transform:uppercase;letter-spacing:.13em;font-weight:700;font-size:.75rem;color:var(--teal);margin:0 0 10px}.lead{font:400 clamp(1.45rem,3vw,2rem)/1.4 Georgia,serif;letter-spacing:-.02em;margin:0 0 20px}.intro p:not(.eyebrow):not(.lead){color:var(--muted);max-width:740px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.tag{background:var(--pale);color:#205d58;padding:5px 12px;border-radius:30px;font-size:.85rem;font-weight:600}.section{border-top:1px dashed #9cb7b3;margin-top:45px;padding-top:33px;scroll-margin-top:20px}h2{font:700 2.3rem/1.1 Caveat,cursive;margin:0 0 18px;color:#183d39}h3{font-size:1.05rem;line-height:1.4;margin:0 0 5px}p{margin:0 0 12px}.muted{color:var(--muted)}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.project{padding:22px;border:1px solid var(--line);border-radius:8px;background:#fcfefd}.project p{color:var(--muted);margin:0}.items{list-style:none;padding:0;margin:0}.items li{padding:18px 0;border-bottom:1px solid #e4edeb}.items li:first-child{padding-top:0}.items li:last-child{border:0}.items p{margin:5px 0 0}.meta{font-size:.9rem;color:var(--muted)}.label{display:inline-block;font-size:.75rem;font-weight:700;color:#205d58;background:var(--pale);padding:2px 8px;border-radius:3px;margin:0 0 6px}.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 30px}.skills p{margin:0}.contact{background:var(--pale);padding:28px;border-radius:8px}.contact h2{margin-bottom:8px}.links{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:18px;font-weight:600}footer{border-top:1px solid #e2ecea;padding:25px 0;color:var(--muted);font-size:.88rem}@media(max-width:620px){.masthead{padding:42px 0 32px}.nav-inner{gap:10px 21px}.project-grid,.skills{grid-template-columns:1fr}main{padding-top:32px}.section{margin-top:35px}.wrap{width:min(100% - 32px,980px)}}
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background-color: #ffffff;
+      color: #000000;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    .header {
+      max-width: 900px;
+      margin: 30px auto 25px auto;
+      padding: 0 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .profile-photo {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: none;
+      object-fit: cover;
+      display: block;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .logo-img { width: 48px; height: 48px; object-fit: contain; }
+
+    .name-title {
+      font-size: 32px;
+      font-family: Georgia, serif;
+      font-style: italic;
+      font-weight: 700;
+      color: #276d65;
+    }
+
+    .nav-bar { background-color: #236e69; padding: 12px 20px; width: 100%; }
+
+    .nav-container {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    .nav-container a {
+      color: #ffffff;
+      text-decoration: none;
+      font-family: 'Caveat', cursive;
+      font-size: 26px;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-container a:hover { text-decoration: underline; }
+
+    .content { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+
+    h2 {
+      font-family: 'Caveat', cursive;
+      font-size: 34px;
+      font-weight: 700;
+      color: #000000;
+      margin-bottom: 8px;
+    }
+
+    h3 { font-size: 17px; margin: 14px 0 6px; color: #236e69; }
+
+    .separator {
+      border: none;
+      border-top: 1.5px dashed #333333;
+      margin: 35px 0;
+    }
+
+    p { font-size: 16px; color: #222222; margin-bottom: 12px; }
+
+    ul { margin-left: 20px; margin-bottom: 12px; }
+    li { margin-bottom: 8px; font-size: 16px; }
+    .meta { color: #555555; font-size: 14px; }
+    a.inline { color: #236e69; }
   </style>
 </head>
 <body>
-  <header class="masthead wrap"><img src="admin.jpg" alt="Mohammad Pashaei" class="profile-photo"><div class="brand"><img src="white_logo.jpg" alt="" class="logo-img"><h1>Mohammad Pashaei</h1></div><p class="subtitle">Multi-agent learning · Complex systems · Intelligent decision-making</p></header>
-  <nav aria-label="Main navigation"><div class="nav-inner wrap"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#contact">Contact</a><a href="CV_Mohammad_Pashaei.pdf">My CV</a></div></nav>
-  <main class="wrap">
-    <section id="about" class="intro"><p class="eyebrow">Hello, I’m Mohammad</p><p class="lead">I study how intelligent agents learn, coordinate, and adapt in complex environments.</p><p>My research focuses on multi-agent reinforcement learning and complex systems, with an emphasis on football simulation, strategic behavior, and the emergence of coordination. My background spans sports engineering, mechanical engineering, and applied machine learning.</p><div class="tags"><span class="tag">Multi-agent RL</span><span class="tag">Complex systems</span><span class="tag">Game theory</span><span class="tag">Network science</span><span class="tag">Emergent behavior</span></div></section>
-    <section id="research" class="section"><h2>Research &amp; projects</h2><div class="project-grid">
-      <article class="project"><h3>Opponent tactical awareness in football</h3><p>Master’s thesis research using multi-agent reinforcement learning to investigate opponent tactics, decentralized coordination, and emergent behavior in football simulation.</p></article>
-      <article class="project"><h3>Global-context critic</h3><p>Research on asymmetric actor-critic methods for multi-agent football simulation, including how global environmental signals can lead to overfitting.</p></article>
-      <article class="project"><h3>Strategic alignment &amp; reward optimization</h3><p>Studying how cooperative behavior and effective rules can emerge from environmental structure in multi-agent systems.</p></article>
-      <article class="project"><h3>Acoustic fault diagnosis</h3><p>Machine-learning methods for diagnosing ventilation fan faults using acoustic and vibration data, including spectral and cepstral features.</p></article>
-    </div></section>
-    <section id="publications" class="section"><h2>Publications</h2><ul class="items">
-      <li><span class="label">Journal · Accepted manuscript</span><h3>Global-Context Critic: Asymmetric Actor-Critic for Multi-Agent Football Simulation</h3><p class="meta">Pashaei, M., Bohloul, A., &amp; Fahim, A. · Journal of Algorithms and Computation · 2026</p></li>
-      <li><span class="label">Journal · Full article in press</span><h3>Unsupervised Plank Posture Assessment Using Fuzzy C-Means Clustering and Multi-Objective Threshold Optimization</h3><p class="meta">Pashaei, M., Mortezania, F., &amp; Amiri, H. · Journal of Research in Health · Abstract published</p></li>
-      <li><span class="label">Conference · Accepted and presented</span><h3>RSP-ADMM-PID: Robust Safety-Projected Adaptive Glucose Control Across Heterogeneous Virtual Cohorts</h3><p class="meta">Forootan, E., Mahmoudi, S., Pashaei, M., et al. · ICBME · 2026</p></li>
-      <li><span class="label">Conference · 2025</span><h3>AXAN-Net: An Adaptive Exponential Approximator Neural Network for Latent Feature Composition with Application in Audio-Based Fan Fault Detection</h3><p class="meta">Pashaei, M., Forootan, E., Mahmoudi, S., Mazaheri, R., &amp; Masoudi-Nejad, A. · ICSPIS · IEEE</p><p><a href="https://doi.org/10.1109/ICSPIS68676.2025.11551758">View publication</a></p></li>
-      <li><span class="label">Conference · 2025</span><h3>Short-Term Gains vs. Long-Term Success: Reward Strategy Design for Reinforcement Learning in Football</h3><p class="meta">Pashaei, M., Tayebi, A., Amiri, H., &amp; Fahim, A. · ICBME · IEEE</p><p><a href="https://doi.org/10.1109/ICBME68496.2025.11392257">View publication</a></p></li>
-      <li><span class="label">Conference · 2024</span><h3>Audio-Based Fault Diagnosis of Ventilation Fans Using Machine Learning Algorithms</h3><p class="meta">Pashaei, M., Aghdaei, A., &amp; Khorramabadi Arani, M. · ISAV</p></li>
-    </ul></section>
-    <section id="education" class="section"><h2>Education</h2><ul class="items"><li><h3>M.Sc. in Sports Engineering</h3><p class="meta">University of Tehran · 2024–2026</p><p>Applied multi-agent reinforcement learning and complex systems. GPA: 19.30/20; top 3 student in cohort. Supervisors: Dr. Ali Fahim and Dr. Akbar Bohloul.</p></li><li><h3>B.Sc. in Mechanical Engineering (Mechatronics)</h3><p class="meta">Isfahan University of Technology · 2018–2023</p><p>Thesis: Audio-Based Fault Diagnosis of Ventilation Fans Using Machine Learning Algorithms.</p></li></ul></section>
-    <section class="section"><h2>Tools &amp; experience</h2><div class="skills"><p><strong>Learning &amp; optimization</strong><br><span class="muted">PyTorch, PyTorch Geometric, JAX, Stable Baselines3, Gymnasium, PettingZoo, scikit-learn</span></p><p><strong>Programming &amp; data</strong><br><span class="muted">Python, C++, MATLAB, NumPy, Pandas, NetworkX, SciPy</span></p><p><strong>Teaching</strong><br><span class="muted">Teaching assistant in Digital Image Processing and Linear Algebra at the University of Tehran.</span></p><p><strong>Applied engineering</strong><br><span class="muted">Experience in reliability planning, machine-learning engineering, and industrial automation.</span></p></div></section>
-    <section id="contact" class="section"><div class="contact"><h2>Get in touch</h2><p>Interested in research, collaboration, or a conversation? I’d be glad to connect.</p><a href="mailto:Mo.pashaei.xii@gmail.com">Mo.pashaei.xii@gmail.com</a><div class="links"><a href="https://www.linkedin.com/in/mohammad-pashaei-xii/">LinkedIn</a><a href="https://github.com/Pashaei-DPR">GitHub</a><a href="https://scholar.google.com/citations?user=jHeEncoAAAAJ&amp;hl=en">Google Scholar</a><a href="CV_Mohammad_Pashaei.pdf">Download CV</a></div></div></section>
-  </main><footer><div class="wrap">Mohammad Pashaei · Research &amp; projects</div></footer>
-</body></html>
 
+  <div class="header">
+    <img src="admin.jpg" alt="Mohammad Pashaei" class="profile-photo">
+    <div class="brand">
+      <img src="white_logo.jpg" alt="Logo" class="logo-img">
+      <h1 class="name-title">Mohammad Pashaei</h1>
+    </div>
+  </div>
+
+  <nav class="nav-bar">
+    <div class="nav-container">
+      <a href="#">Loud Thinking</a>
+      <a href="CV_Mohammad_Pashaei.pdf" target="_blank">My CV</a>
+      <a href="https://www.linkedin.com/in/mohammad-pashaei-xii/" target="_blank">LinkedIn</a>
+      <a href="https://github.com/Pashaei-DPR" target="_blank">GitHub</a>
+      <a href="https://scholar.google.com/citations?user=jHeEncoAAAAJ&hl=en" target="_blank">Google Scholar</a>
+      <a href="mailto:Mo.pashaei.xii@gmail.com">Mo.pashaei.xii@gmail.com</a>
+    </div>
+  </nav>
+
+  <main class="content">
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I am a researcher in applied multi-agent reinforcement learning and complex systems. I hold an M.Sc. in Sports Engineering from the University of Tehran (2024–2026, GPA 19.30/20, top 3 in my cohort) and a B.Sc. in Mechanical Engineering (Mechatronics) from Isfahan University of Technology.</p>
+      <p>My work asks how cooperative behavior, coordination norms, and effective rules emerge from agent interactions and environmental structure, rather than from top-down reward design. I study this mainly through football simulation, and I also work on machine learning for audio-based fault diagnosis and on control problems.</p>
+      <p><strong>Research interests:</strong> Complex Systems, Game Theory, Network Science, Multi-Agent Reinforcement Learning, Evolutionary Dynamics, Emergent Behavior, and Mechanism Design.</p>
+    </section>
+
+    <hr class="separator">
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul>
+        <li><strong>M.Sc. in Sports Engineering, University of Tehran</strong> (2024–2026)<br>
+          Focus: Applied Multi-Agent Reinforcement Learning &amp; Complex Systems. Supervisors: Dr. Ali Fahim and Dr. Akbar Bohloul.<br>
+          Thesis: <em>Opponent Tactical Awareness in Multi-Agent Reinforcement Learning for Football</em>.<br>
+          <span class="meta">Selected courses: Machine Learning (20/20), Deep Learning (20/20), Digital Image Processing (19.5/20), Statistical Data Analysis &amp; Linear Algebra (19/20).</span></li>
+        <li><strong>B.Sc. in Mechanical Engineering (Mechatronics), Isfahan University of Technology</strong> (2018–2023)<br>
+          Thesis: <em>Audio-Based Fault Diagnosis of Ventilation Fans Using Machine Learning Algorithms</em>.</li>
+      </ul>
+    </section>
+
+    <hr class="separator">
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li><strong>Opponent Tactical Awareness in MARL for Football (Master's thesis):</strong> A MARL-based football simulation environment for studying opponent tactics, decentralized coordination, and emergent behavior.</li>
+        <li><strong>Strategic Alignment &amp; Reward Optimization in Multi-Agent Systems (2026):</strong> Simulated multi-agent RL to show how cooperative behavior and effective rules emerge from environmental structure rather than top-down reward design.</li>
+        <li><strong>Global-Context Critic:</strong> An asymmetric actor-critic for multi-agent football simulation, examining how global environmental signals can cause overfitting and how to address it.</li>
+        <li><strong>Unsupervised Plank Posture Assessment:</strong> Fuzzy C-Means clustering with multi-objective threshold optimization to assess plank posture without labels.</li>
+        <li><strong>Passive Acoustic Detection of Obstacles in Fan Airflow:</strong> Cepstral and spectral features with SVM and KNN classifiers.</li>
+        <li><strong>Audio-Based Fault Diagnosis of Ventilation Fans:</strong> Machine-learning methods using acoustic and vibration data, developed at AVAlab (2021–2022).</li>
+      </ul>
+    </section>
+
+    <hr class="separator">
+
+    <section id="ongoing">
+      <h2>Ongoing Projects</h2>
+      <ul>
+        <li><strong>Graduate Researcher, University of Tehran Sport Engineering Lab (2025–present):</strong> Studying how behavioral rules and coordination norms emerge from agent interactions and environmental structure, as an extended version of the work presented at ICBME 2025.</li>
+        <li><strong>Journal articles in progress:</strong> the Global-Context Critic manuscript (accepted, Journal of Algorithms and Computation) and the plank posture assessment paper (Journal of Research in Health; abstract published, full article in press).</li>
+      </ul>
+    </section>
+
+    <hr class="separator">
+
+    <section id="publications">
+      <h2>Publications</h2>
+
+      <h3>Journal Articles</h3>
+      <ul>
+        <li>Pashaei, M., Bohloul, A., &amp; Fahim, A. (2026). Global-Context Critic: Asymmetric Actor-Critic for Multi-Agent Football Simulation. <em>Journal of Algorithms and Computation</em>. (Accepted)</li>
+        <li>Pashaei, M., Mortezania, F., &amp; Amiri, H. Unsupervised Plank Posture Assessment Using Fuzzy C-Means Clustering and Multi-Objective Threshold Optimization. <em>Journal of Research in Health</em>. (Abstract published; full article in press)</li>
+      </ul>
+
+      <h3>Conference Proceedings</h3>
+      <ul>
+        <li>Forootan, E., Mahmoudi, S., Pashaei, M., Khodadadi Aski, F., Bahrami, F., &amp; Masoudi-Nejad, A. (2026). RSP-ADMM-PID: Robust Safety-Projected Adaptive Glucose Control Across Heterogeneous Virtual Cohorts. <em>Proceedings of the 33rd National and 11th International Iranian Conference on Biomedical Engineering (ICBME)</em>. (Accepted and presented)</li>
+        <li>Pashaei, M., Tayebi, A., Amiri, H., &amp; Fahim, A. (2025). Short-Term Gains vs. Long-Term Success: Reward Strategy Design for Reinforcement Learning in Football. <em>Proceedings of the 32nd National and 10th International Iranian Conference on Biomedical Engineering (ICBME)</em>, 1327–1331, IEEE. <a class="inline" href="https://doi.org/10.1109/ICBME68496.2025.11392257" target="_blank">DOI: 10.1109/ICBME68496.2025.11392257</a></li>
+        <li>Pashaei, M., Forootan, E., Mahmoudi, S., Mazaheri, R., &amp; Masoudi-Nejad, A. (2025). AXAN-Net: An Adaptive Exponential Approximator Neural Network for Latent Feature Composition with Application in Audio-Based Fan Fault Detection. <em>Proceedings of the 11th International Conference on Signal Processing and Intelligent Systems (ICSPIS)</em>, 474–479, IEEE. <a class="inline" href="https://doi.org/10.1109/ICSPIS68676.2025.11551758" target="_blank">DOI: 10.1109/ICSPIS68676.2025.11551758</a></li>
+        <li>Pashaei, M., Aghdaei, A., &amp; Khorramabadi Arani, M. (2024). Audio-Based Fault Diagnosis of Ventilation Fans Using Machine Learning Algorithms. <em>Proceedings of the 14th International Conference on Acoustics and Vibration (ISAV)</em>.</li>
+      </ul>
+    </section>
+
+    <hr class="separator">
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <h3>Teaching</h3>
+      <ul>
+        <li><strong>Teaching Assistant, Digital Image Processing</strong> (Mar–Aug 2026), University of Tehran, Instructor: Dr. Hadi Amiri. Designed homework assignments, course projects, and grading rubrics for graduate students.</li>
+        <li><strong>Teaching Assistant, Linear Algebra</strong> (Sep 2025–Feb 2026), University of Tehran, Instructor: Dr. Hadi Amiri. Designed final projects and evaluation criteria.</li>
+      </ul>
+
+      <h3>Work</h3>
+      <ul>
+        <li><strong>Reliability Planner, SCI</strong> (Feb–Aug 2024): Formulated a sequential decision-making problem for maintenance scheduling under uncertainty and optimized workflows with data-driven reliability metrics.</li>
+        <li><strong>Machine Learning Engineering Intern, Snowatec</strong> (Jun–Aug 2022): Built and deployed ML models for automated fault diagnosis from acoustic, vibration, and electrical-current signals, turning research methods into production pipelines.</li>
+        <li><strong>Automation Engineering Intern, FarTest</strong> (Jan 2021–Mar 2022): Engineered and assembled an automated manufacturing line integrating PLCs, sensors, and actuators.</li>
+      </ul>
+    </section>
+
+    <hr class="separator">
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <ul>
+        <li><strong>Reinforcement Learning &amp; Optimization:</strong> Stable Baselines3, Gymnasium, PettingZoo, pymoo, scikit-fuzzy</li>
+        <li><strong>Machine Learning &amp; Deep Learning:</strong> PyTorch, PyTorch Geometric (PyG), JAX, Scikit-learn, XGBoost</li>
+        <li><strong>Data &amp; Visualization:</strong> NumPy, Pandas, NetworkX, SciPy, Matplotlib, Plotly</li>
+        <li><strong>Programming:</strong> Python, C++, MATLAB</li>
+        <li><strong>DevOps &amp; Tools:</strong> Git/GitHub, Docker, Linux (Ubuntu), MySQL</li>
+        <li><strong>Robotics / Embodied AI / Automation:</strong> Arduino, Raspberry Pi, AVR, PLC programming, Factory I/O</li>
+      </ul>
+    </section>
+
+    <hr class="separator">
+
+    <section id="certificates">
+      <h2>Certificates &amp; Languages</h2>
+      <ul>
+        <li>EF SET English C1 Certificate</li>
+        <li>Supervised Machine Learning: Regression and Classification (DeepLearning.AI)</li>
+        <li>Python for Data Science and AI (IBM)</li>
+        <li><strong>Languages:</strong> English (fluent), German (beginner), Persian (native)</li>
+      </ul>
+    </section>
+
+  </main>
+
+</body>
+</html>
